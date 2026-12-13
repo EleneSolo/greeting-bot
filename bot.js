@@ -52,4 +52,6 @@ let botLocationSentence = `I live in ${botLocation}`;
         ${newNicknameGreeting} 
         ${favoriteSubjectSentence}`);
 
+       // + ით არ დამიწერია , სამწუხაროდ ბოლოს გავიაზრე  ,განსხვავება ალბათ ტექსტებს შორის გამოტოვებაში იქნებოდა .
+
 
